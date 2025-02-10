@@ -1,3 +1,5 @@
 Welcome to the sonorust wiki!
 
-Todo...
+Botのセットアップ方法: [Setup](./Setup.md)
+
+コマンド一覧: [Commands](./Commands.md)

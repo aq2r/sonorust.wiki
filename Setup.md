@@ -30,6 +30,15 @@ Style-Bert-VITS2 `server_fastapi.py` の場合は Sbv2 側でも設定を変え�
 
 <sub>v2.2.0で追加</sub>
 
+
+### Fastread limit の入力
+
+/server コマンドから長い文字の時に素早く読み上げる機能をONにしているとき、
+
+素早く読み上げるようになる文字数を指定します。
+
+<sub>v2.3.0で追加</sub>
+
 ### Default Model の指定
 
 デフォルトでどの名前のモデルを使用するか指定します。
